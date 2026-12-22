@@ -60,12 +60,12 @@ Hands-on networking labs built while studying for CCNA, covering basic topology 
 
 **Tools:** Cisco Packet Tracer, Cisco IOS
 
-### 🎓 Student Academic Performance Analysis
+### 🎓 [Student Academic Performance Analysis](https://github.com/anton2423865/Analysis-of-Factors-Affecting-Student-Academic-Performance)
 Cleaned, analyzed and visualized student data to explore how demographic and academic factors relate to performance.
 
 **Tools:** Python, Pandas, NumPy, Matplotlib, Seaborn
 
-### 🚲 Bike Sales Analysis
+### 🚲 [Bike Sales Analysis](https://github.com/anton2423865/Bike-sales-dataset)
 Built an interactive dashboard to explore customer behaviour, regional sales trends and purchasing patterns.
 
 **Tools:** Excel, Power Query, Power BI
