@@ -55,18 +55,29 @@ I enjoy exploring cloud platforms, networking and infrastructure, and learning h
 
 ## 📂 Featured Projects
 
+### 🌐 [Cisco Packet Tracer Labs](https://github.com/anton2423865/packet-tracer-labs)
+Hands-on networking labs built while studying for CCNA, covering basic topology design, VLANs, inter-VLAN routing, port security and EtherChannel (PAgP).
+
+**Tools:** Cisco Packet Tracer, Cisco IOS
+
 ### 🎓 Student Academic Performance Analysis
-Explored how demographic and academic factors relate to student performance, through data cleaning, exploratory analysis and visualization.
+Cleaned, analyzed and visualized student data to explore how demographic and academic factors relate to performance.
 
 **Tools:** Python, Pandas, NumPy, Matplotlib, Seaborn
 
 ### 🚲 Bike Sales Analysis
-Studied customer behaviour, regional trends and purchasing patterns using pivot tables, customer segmentation and an interactive dashboard.
+Built an interactive dashboard to explore customer behaviour, regional sales trends and purchasing patterns.
 
 **Tools:** Excel, Power Query, Power BI
 
 ## 📜 Certifications
 
+### In Progress
+- 📘 **Cisco Certified Network Associate (CCNA)**
+- ☁️ **Microsoft Certified: Azure Administrator Associate (AZ-104)**
+- 🖥️ **Windows Server Hybrid Administration**
+
+### Completed
 - 🎓 **AI-Driven Data Analytics Foundational** (Illinois Tech / NSDC)
 
 ---
